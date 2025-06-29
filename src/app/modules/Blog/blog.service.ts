@@ -146,7 +146,6 @@ const getSingleBlog = async (id: string) => {
 };
 
 
-
 export const BlogService = {
   createBlog,
   updateBlog,
